@@ -1,0 +1,5 @@
+{
+  "name": "Ethiopia Strategic Portal",
+  "description": "A comprehensive platform for Ethiopian diplomacy, politics, economics, and strategic intelligence with AI-powered analysis.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
